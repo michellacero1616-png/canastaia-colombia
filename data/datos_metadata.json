@@ -1,0 +1,16 @@
+{
+  "nombre": "Inflacion interanual de alimentos Colombia (IPC COICOP 01)",
+  "fuente_primaria": "Fondo Monetario Internacional, CPI database",
+  "fuente_consulta": "https://statisticsoftheworld.com/series/IMF.CPI.FOOD.YOY.M/colombia",
+  "fuente_oficial": "https://data.imf.org/",
+  "codigo_serie": "IMF.CPI.FOOD.YOY.M, COL",
+  "fecha_corte_snapshot": "2026-12-04",
+  "periodo_inicio": "2019-01",
+  "periodo_fin": "2026-09",
+  "filas_esperadas": 93,
+  "frecuencia": "mensual",
+  "unidad": "porcentaje interanual de precios de alimentos y bebidas no alcoholicas",
+  "tratamiento": "Transcripcion de observaciones publicadas, fecha en YYYY-MM, conversion a float, orden cronologico, validacion de continuidad, duplicados, valores ausentes y unidad; no interpolacion ni cambio de base.",
+  "licencia_fuente": "IMF statistical data, Copyright and Usage Section VIII: atribuir al FMI, preservar integridad y declarar transformaciones; confirmar terminos vigentes para redistribucion.",
+  "advertencia": "La variacion interanual del componente alimentos NO es la inflacion general de Colombia, ni el precio de la canasta familiar, ni una cotizacion local."
+}

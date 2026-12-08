@@ -1,0 +1,18 @@
+CANASTAIA COLOMBIA - EMPIEZA AQUI
+
+1. Descomprime el ZIP.
+2. Lee docs/PASOS_PARA_ENTREGAR_EN_MOODLE.md.
+3. Sube los archivos a un repositorio PUBLICO en GitHub.
+4. Conecta GitHub con https://share.streamlit.io y publica app.py.
+5. Comprueba los enlaces en una ventana privada del navegador.
+6. Si vas a entregar video, grabate con camara y pantalla usando
+   docs/GUION_SUSTENTACION_7_MIN.md (maximo siete minutos).
+7. Pega las URL reales de GitHub, Streamlit y video (si aplica) en Moodle.
+
+EL ZIP CONTIENE: app.py, 93 meses de datos reales, modelos Ridge, Random
+Forest y MLP, KMeans, RAG/agente, tests, informe, referencias y guion.
+
+AVISO IMPORTANTE: el codigo Python del nucleo paso las pruebas automaticas.
+NO se realizo un despliegue publico desde este entorno ni se grabo el video.
+El modo RAG generativo depende de una API opcional; el agente con herramientas
+y el RAG extractivo funcionan sin credenciales.

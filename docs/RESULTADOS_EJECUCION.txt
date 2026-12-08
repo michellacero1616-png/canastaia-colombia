@@ -1,0 +1,29 @@
+CALIDAD {'registros': 93, 'duplicados': 0, 'nulos': 0, 'desde': '2019-01', 'hasta': '2026-09'}
+
+METRICAS TEST CRONOLOGICO
+           Modelo  MAE (puntos porcentuales)  RMSE (puntos porcentuales)     R2 Entrenamiento
+    Base ingenua                      0.575                       0.651  0.133    Sin ajuste
+ Regresion Ridge                      0.756                       0.967 -0.915      Temporal
+Bosque aleatorio                      0.600                       0.703 -0.012      Temporal
+Red neuronal MLP                      0.668                       0.831 -0.412      Temporal
+
+PREDICCIONES MES SIGUIENTE
+Regresion Ridge {'mes': '2026-10', 'estimacion': 7.29797502765606, 'ultimo_observado': 6.7, 'cambio_simulado': 0.0}
+Bosque aleatorio {'mes': '2026-10', 'estimacion': 6.21305767497948, 'ultimo_observado': 6.7, 'cambio_simulado': 0.0}
+Red neuronal MLP {'mes': '2026-10', 'estimacion': 6.267733575282859, 'ultimo_observado': 6.7, 'cambio_simulado': 0.0}
+
+PATRONES
+  inflacion_alimentos_yoy_pct  variacion_1m   patron
+                    5.483333      0.030303 Patron 1
+                   16.860000     -2.460000 Patron 2
+                   21.525000      1.700000 Patron 3
+
+BACKTEST POR REGIMEN
+                                        mean  count
+modelo           regimen_real                     
+Bosque aleatorio Elevado (>=10%)  10.052082     27
+                 Menor a 10%       2.013380     37
+Red neuronal MLP Elevado (>=10%)  12.133079     27
+                 Menor a 10%       2.576920     37
+Regresion Ridge  Elevado (>=10%)   9.310231     27
+                 Menor a 10%       1.740298     37

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "DANE-IPC-01",
+    "titulo": "Que es el IPC y que mide",
+    "tema": "ipc inflacion definiciones precios",
+    "fuente": "DANE - Preguntas frecuentes del IPC",
+    "url": "https://www.dane.gov.co/index.php/estadisticas-por-tema/precios-y-costos/indice-de-precios-al-consumidor-ipc/preguntas-frecuentes-ipc",
+    "texto": "El indice de precios al consumidor (IPC) mide cambios en los precios de una canasta representativa del consumo de los hogares. La inflacion suele entenderse como el aumento general de precios; el IPC permite seguir ese cambio. El IPC no es una lista de precios de productos especificos, ni permite concluir por si solo que una ciudad es mas cara que otra. El componente alimentos representa una parte de la canasta y no debe confundirse con la inflacion total."
+  },
+  {
+    "id": "IMF-DATOS-02",
+    "titulo": "Que contiene el dataset del proyecto",
+    "tema": "dataset datos historicos FMI alimentos variacion interanual",
+    "fuente": "Fondo Monetario Internacional / Statistics of the World",
+    "url": "https://statisticsoftheworld.com/series/IMF.CPI.FOOD.YOY.M/colombia",
+    "texto": "La serie IMF.CPI.FOOD.YOY.M para Colombia contiene variaciones porcentuales interanuales mensuales de los precios de alimentos y bebidas no alcoholicas. Un valor de 6,7 por ciento en septiembre de 2026 significa que el indicador para ese mes fue 6,7 por ciento mayor que el de septiembre del ano anterior; no significa que los precios subieron 6,7 por ciento entre agosto y septiembre. Esta version del proyecto usa solo observaciones entre enero de 2019 y septiembre de 2026."
+  },
+  {
+    "id": "BANREP-META-03",
+    "titulo": "Meta de inflacion de Colombia",
+    "tema": "meta inflacion banco republica politica monetaria 3 por ciento",
+    "fuente": "Banco de la Republica - Econo-cimientos",
+    "url": "https://www.banrep.gov.co/es/banrep-educa/econo-cimientos/que-es-meta-inflacion",
+    "texto": "El Banco de la Republica utiliza una meta de inflacion anual del 3 por ciento y comunica un rango de referencia del 2 al 4 por ciento. La meta se refiere a la inflacion total de consumidores, no a cada subcategoria por separado. Por ello, que la inflacion de alimentos supere el 3 por ciento no demuestra por si mismo incumplimiento de la meta general. La politica monetaria busca preservar el poder adquisitivo a mediano plazo."
+  },
+  {
+    "id": "BANREP-FACTORES-04",
+    "titulo": "Factores relacionados con episodios de inflacion",
+    "tema": "por que suben alimentos precios choques abastecimiento peso costos colombia",
+    "fuente": "Banco de la Republica - Explicado: inflacion pospandemia",
+    "url": "https://www.banrep.gov.co/es/preguntas-frecuentes/blog-explicado-inflacion-colombia-pospandemia",
+    "texto": "El Banco de la Republica ha senalado que el repunte inflacionario posterior a la pandemia en Colombia estuvo asociado con una combinacion de presiones internas y externas. Entre los factores de contexto se encuentran las alteraciones al abastecimiento en 2021, la depreciacion del peso durante 2021 y 2022, los costos, ajustes de tarifas y cambios en las condiciones economicas. La correlacion temporal de estos hechos no demuestra que un solo factor explique por completo un mes puntual del componente alimentario."
+  },
+  {
+    "id": "BANREP-TASA-05",
+    "titulo": "Como funciona la tasa de intervencion",
+    "tema": "tasa interes politica monetaria inflacion banco republica",
+    "fuente": "Banco de la Republica - Tasa de interes de intervencion",
+    "url": "https://www.banrep.gov.co/es/glosario/tasa-interes-politica-monetaria",
+    "texto": "La tasa de interes de politica monetaria es una de las principales herramientas del Banco de la Republica para influir en las condiciones de liquidez, el credito y la evolucion futura de la inflacion. Sus efectos suelen producirse con rezagos. La aplicacion CanastaIA no estima una relacion causal ni permite establecer que un cambio en la tasa generara una variacion exacta de los alimentos al mes siguiente."
+  },
+  {
+    "id": "LEY-DATOS-06",
+    "titulo": "Proteccion de datos personales en Colombia",
+    "tema": "ley 1581 2012 privacidad datos personales colombia",
+    "fuente": "Ley 1581 de 2012 / CONPES 4144 de 2025",
+    "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/CONPES_DNP_4144_2025.htm",
+    "texto": "La Ley 1581 de 2012 contiene reglas generales sobre tratamiento de datos personales en Colombia. CanastaIA usa una serie economica agregada y no requiere nombres, cedulas ni direcciones particulares para funcionar. Los usuarios no deben ingresar datos personales o sensibles en las consultas. Las peticiones enviadas a un proveedor de IA externo, si se configura uno, deben ser tratadas segun sus politicas de privacidad y los avisos de la aplicacion."
+  },
+  {
+    "id": "POLITICA-IA-07",
+    "titulo": "Politica nacional de IA y regulacion",
+    "tema": "CONPES 4144 2025 ley inteligencia artificial responsabilidad transparencia",
+    "fuente": "DNP - CONPES 4144 de 2025; Corte Constitucional C-212/26",
+    "url": "https://normograma.mintic.gov.co/mintic/compilacion/docs/CONPES_DNP_4144_2025.htm",
+    "texto": "El CONPES 4144 de 2025 formula la Politica Nacional de Inteligencia Artificial y plantea lineamientos de gobernanza y uso responsable, pero no constituye por si solo una ley integral de IA. La Corte Constitucional, en C-212 de 2026, describio la Ley 2502 de 2025 como una norma vigente relacionada con agravantes del fraude de identidad mediante IA, no como un regimen integral para todas las aplicaciones de IA. CanastaIA debe informar que sus resultados son experimentales, explicar sus errores y preservar la supervision humana."
+  },
+  {
+    "id": "METODO-08",
+    "titulo": "Limitaciones de las predicciones automaticas",
+    "tema": "inteligencia artificial sesgos machine learning prediccion incertidumbre modelos",
+    "fuente": "CanastaIA Colombia - Informe metodologico del proyecto",
+    "url": "https://statisticsoftheworld.com/series/IMF.CPI.FOOD.YOY.M/colombia",
+    "texto": "Los modelos del proyecto se entrenan con un historial nacional mensual relativamente corto. Las predicciones consideran solo las tasas de meses anteriores y el mes de calendario; no incluyen clima, tasa de cambio, transporte, conflictos, cosechas, salarios ni informacion regional. No son pronosticos oficiales ni recomendaciones economicas individuales. El error de prediccion puede crecer significativamente ante choques fuertes; se debe comparar contra una linea base ingenua."
+  },
+  {
+    "id": "METODO-09",
+    "titulo": "Como interpretar los patrones de K-Means",
+    "tema": "kmeans clustering grupos patrones regimens aprendizaje no supervisado",
+    "fuente": "CanastaIA Colombia - Informe metodologico del proyecto",
+    "url": "https://scikit-learn.org/stable/modules/clustering.html#k-means",
+    "texto": "K-Means agrupa los meses que tienen combinaciones parecidas de variacion interanual de alimentos y cambio frente al mes anterior. Los tres patrones son categorias estadisticas relativas a los datos del proyecto, no son niveles de riesgo certificados por el DANE ni el Banco de la Republica. El numero de grupos se elige con fines ilustrativos y los resultados dependen de las variables y del periodo analizado."
+  }
+]
